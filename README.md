@@ -1,4 +1,4 @@
-# This repository contains the simulation code for our review article, "Information Leakage in Genomic Medicine: Sources, Consequences, and Prevention in Disease Prediction." All data are simulated; no real patient data were used.
+This repository contains the simulation code for our review article, "Information Leakage in Genomic Medicine: Sources, Consequences, and Prevention in Disease Prediction." All data are simulated; no real patient data were used.
 
 ## Requirements
 
